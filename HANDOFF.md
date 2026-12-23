@@ -109,7 +109,7 @@ uv run python scripts/theme_snapshot.py --preset hyperscaler_capex
 一次記憶は GitHub ではなく、以下の Obsidian vault です。
 
 ```text
-/mnt/c/Users/BlueF/Dropbox/obsidian1/10_Investment/投資分析 with Claude/
+/mnt/c/Users/BlueF/個人/勉強/投資/旧しぐまAI/
 ```
 
 note PC で同じ運用にするには、Dropbox と Obsidian を入れて、同じパスか、それに近いパスで vault を開けるようにします。パスが変わる場合は `CLAUDE.md` の vault path を更新してください。
